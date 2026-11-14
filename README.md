@@ -50,10 +50,10 @@ Atue como um Product Manager Sênior e Arquiteto de Software especializado em Vi
 ## 3. Evidências das Interações com a IA (Lovable — Modo Plan)
 
 ### 1. Envio do PRD Estruturado (Prompt Final)
-![Prompt Final FinPilot AI]<img width="1364" height="1441" alt="vc1" src="https://github.com/user-attachments/assets/3139e41b-16bc-4a98-85e4-53edd545f90b" />
+<img width="1364" height="1441" alt="vc1" src="https://github.com/user-attachments/assets/3139e41b-16bc-4a98-85e4-53edd545f90b" />
 
 ### 2. Plano de MVP, Fluxo de Telas, Arquitetura de Agentes e Banco de Dados Gerados
-![Plano de MVP FinPilot AI]<img width="949" height="3150" alt="vc2" src="https://github.com/user-attachments/assets/04228790-1043-41fd-a7b9-c137b2e70ed4" />
+<img width="949" height="3150" alt="vc2" src="https://github.com/user-attachments/assets/04228790-1043-41fd-a7b9-c137b2e70ed4" />
 
 ---
 
